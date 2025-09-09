@@ -1,0 +1,100 @@
+.grid-container {
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 10px;
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  height: auto; /* Changed from 100vh to auto */
+  overflow: hidden;
+  grid-template-columns: 1fr;
+}
+
+.top-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3px;
+  padding: 5px;
+  width: 100%;
+  height: auto; /* Changed from 100% to auto */
+  background-color: #f0f0f0;
+  border-radius: 10px;
+}
+
+.profile-picture {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.profile-img {
+  width: 70%;
+  height: auto;
+  border-radius: 50%;
+  object-fit: cover;
+  aspect-ratio: 1 / 1;
+  border: 2px solid #fff;
+}
+
+.about-me {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: justify;
+  line-height: 1.5;
+  font-size: 1em;
+}
+
+.bottom-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  padding: 5px;
+  width: 100%;
+  height: auto; /* Changed from 120% to auto */
+}
+
+.hobbies {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.aspirations {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+/* Media query for tablet and mobile devices */
+@media (max-width: 768px) {
+  .top-section {
+    grid-template-columns: 1fr; /* Stack profile picture and about me section on top of each other */
+  }
+  .bottom-section {
+    grid-template-columns: 1fr; /* Stack hobbies and aspirations sections on top of each other */
+  }
+  .profile-img {
+    width: 100%; /* Make profile image full width on smaller screens */
+  }
+}
+
+/* Media query for mobile devices */
+@media (max-width: 480px) {
+  .grid-container {
+    padding: 10px; /* Reduce padding on smaller screens */
+  }
+  .top-section {
+    padding: 10px; /* Reduce padding on smaller screens */
+  }
+  .bottom-section {
+    padding: 10px; /* Reduce padding on smaller screens */
+  }
+  .profile-picture {
+    padding: 10px; /* Reduce padding on smaller screens */
+  }
+}
